@@ -1,0 +1,391 @@
+.about-container {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Hero Section Styles */
+.about-hero-section {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+}
+
+.about-hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.about-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+  color: #333333;
+}
+
+.about-hero-content h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  color:  #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.about-hero-content p {
+  font-size: 1.5rem;
+  color: #333333;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Section Badge */
+.about-section-badge {
+  display: inline-block;
+  background: rgba(33, 150, 243, 0.1);
+  color: #2196f3;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+  text-transform: uppercase;
+}
+
+/* Mission Section */
+.about-mission-section {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-mission-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-mission-text h2 {
+  font-size: 2.8rem;
+  color: #2196f3;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.about-mission-text p {
+  font-size: 1.2rem;
+  color: #666666;
+  line-height: 1.8;
+}
+
+.about-mission-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.about-stat-item {
+  text-align: center;
+  padding: 30px 20px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  border: 2px solid #2196f3;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.about-stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #2196f3;
+  margin-bottom: 10px;
+}
+
+.about-stat-label {
+  color: #666666;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Story Section */
+.about-story-section {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.about-story-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-story-text h2 {
+  font-size: 2.8rem;
+  color: #2196f3;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.about-story-text p {
+  font-size: 1.1rem;
+  color: #666666;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.about-achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.about-achievement {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #2196f3;
+  font-weight: 500;
+}
+
+.about-achievement i {
+  font-size: 1.2rem;
+  color: #2196f3;
+}
+
+.about-company-icon {
+  font-size: 8rem;
+  color: #2196f3;
+  text-align: center;
+}
+
+/* Leadership Section */
+.about-leadership-section {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-section-header h2 {
+  font-size: 3rem;
+  color: #2196f3;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.about-section-header p {
+  font-size: 1.2rem;
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.about-leader-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  border: 2px solid #2196f3;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.about-leader-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(33, 150, 243, 0.15);
+  border-color: #1976d2;
+  background: #f8f9fa;
+}
+
+.about-leader-avatar {
+  font-size: 3rem;
+  color: #2196f3;
+  margin-bottom: 20px;
+}
+
+.about-leader-card h3 {
+  color: #333333;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.about-leader-role {
+  color: #2196f3;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.about-leader-desc {
+  color: #666666;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Values Section */
+.about-values-section {
+  padding: 100px 20px;
+  background: #f8f9fa;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-value-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  border: 2px solid #2196f3;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-value-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+}
+
+.about-value-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(33, 150, 243, 0.15);
+  border-color: #1976d2;
+  background: #f8f9fa;
+}
+
+.about-value-icon {
+  font-size: 3rem;
+  color: #2196f3;
+  margin-bottom: 25px;
+}
+
+.about-value-card h3 {
+  color: #333333;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.about-value-card p {
+  color: #666666;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-hero-section {
+    min-height: 60vh;
+  }
+  
+  .about-hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .about-hero-content p {
+    font-size: 1.2rem;
+  }
+  
+  .about-mission-content,
+  .about-story-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .about-mission-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-mission-text h2,
+  .about-story-text h2,
+  .about-section-header h2 {
+    font-size: 2.2rem;
+  }
+  
+  .about-leadership-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+  
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .about-hero-content p {
+    font-size: 1rem;
+  }
+  
+  .about-mission-text h2,
+  .about-story-text h2,
+  .about-section-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .about-company-icon {
+    font-size: 6rem;
+  }
+  
+  .about-stat-number {
+    font-size: 2rem;
+  }
+  
+  .about-leader-card,
+  .about-value-card {
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,434 @@
+.physical-mining-container {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Hero Section Styles */
+.physical-mining-hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+}
+
+.physical-mining-hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 85%;
+}
+
+.physical-mining-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+
+.physical-mining-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  padding: 0 20px;
+  color: #333333;
+}
+
+.physical-mining-hero-badge {
+  display: inline-block;
+  background: rgba(33, 150, 243, 0.1);
+  color: #2196f3;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+  text-transform: uppercase;
+}
+
+.physical-mining-hero-content h1 {
+  font-size: 4.5rem;
+  font-weight: 800;
+  color:  #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+
+.physical-mining-hero-content p {
+  font-size: 1.4rem;
+  color: #ffffff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  line-height: 1.6;
+  margin: 0 auto 40px;
+  max-width: 700px;
+  font-weight: 500;
+}
+
+.physical-mining-hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.physical-mining-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.physical-mining-stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #00bbea;
+  margin-bottom: 8px;
+   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.physical-mining-stat-label {
+  font-size: 0.9rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Content Section Styles */
+.physical-mining-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 20px;
+}
+
+.physical-mining-section-badge {
+  display: inline-block;
+  background: rgba(33, 150, 243, 0.1);
+  color: #2196f3;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+  text-transform: uppercase;
+}
+
+.physical-mining-intro {
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+.physical-mining-intro h2 {
+  font-size: 3.2rem;
+  color: #2196f3;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.physical-mining-intro p {
+  font-size: 1.3rem;
+  color: #666666;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.physical-mining-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.physical-mining-section-header h2 {
+  font-size: 3rem;
+  color: #2196f3;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.physical-mining-section-header p {
+  font-size: 1.2rem;
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Methods Grid */
+.physical-mining-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.physical-mining-method-card {
+  background: #f8f9fa;
+  padding: 50px 35px;
+  border-radius: 20px;
+  text-align: center;
+  border: 2px solid #2196f3;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.physical-mining-method-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+}
+
+.physical-mining-method-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px rgba(33, 150, 243, 0.15);
+  border-color: #1976d2;
+  background: #ffffff;
+}
+
+.physical-mining-card-icon {
+  font-size: 3.5rem;
+  color: #2196f3;
+  margin-bottom: 25px;
+}
+
+.physical-mining-method-card h3 {
+  color: #333333;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.physical-mining-method-card p {
+  color: #666666;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.physical-mining-card-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.physical-mining-card-features span {
+  background: rgba(33, 150, 243, 0.1);
+  color: #2196f3;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+}
+
+/* Materials Grid */
+.physical-mining-materials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.physical-mining-material {
+  text-align: center;
+  padding: 45px 25px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  transition: all 0.4s ease;
+  border: 2px solid #2196f3;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.physical-mining-material:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(33, 150, 243, 0.15);
+  border-color: #1976d2;
+  background: #ffffff;
+}
+
+.physical-mining-material-icon {
+  font-size: 4.5rem;
+  color: #2196f3;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.physical-mining-icon-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #2196f3;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.physical-mining-material:hover .physical-mining-material-icon {
+  transform: scale(1.15);
+  color: #1976d2;
+}
+
+.physical-mining-material h4 {
+  color: #333333;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.physical-mining-material p {
+  color: #666666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Expertise Section */
+.physical-mining-expertise-section {
+  margin-top: 100px;
+}
+
+.physical-mining-expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.physical-mining-expertise-card {
+  background: #f8f9fa;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.physical-mining-expertise-card:hover {
+  background: #ffffff;
+  border-color: rgba(33, 150, 243, 0.6);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.physical-mining-expertise-icon {
+  font-size: 2.5rem;
+  color: #2196f3;
+  margin-bottom: 20px;
+}
+
+.physical-mining-expertise-card h3 {
+  color: #333333;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.physical-mining-expertise-card p {
+  color: #666666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .physical-mining-hero {
+    min-height: 70vh;
+  }
+  
+  .physical-mining-hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .physical-mining-hero-content p {
+    font-size: 1.2rem;
+  }
+  
+  .physical-mining-hero-stats {
+    gap: 40px;
+  }
+  
+  .physical-mining-stat-number {
+    font-size: 2rem;
+  }
+  
+  .physical-mining-content {
+    padding: 80px 20px;
+  }
+  
+  .physical-mining-intro h2,
+  .physical-mining-section-header h2 {
+    font-size: 2.5rem;
+  }
+  
+  .physical-mining-methods-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .physical-mining-method-card {
+    padding: 40px 25px;
+  }
+  
+  .physical-mining-materials-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  
+  .physical-mining-expertise-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .physical-mining-hero-content h1 {
+    font-size: 2.2rem;
+  }
+  
+  .physical-mining-hero-content p {
+    font-size: 1rem;
+  }
+  
+  .physical-mining-hero-stats {
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .physical-mining-intro h2,
+  .physical-mining-section-header h2 {
+    font-size: 2rem;
+  }
+  
+  .physical-mining-materials-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .physical-mining-material {
+    padding: 35px 20px;
+  }
+  
+  .physical-mining-material-icon {
+    font-size: 3.5rem;
+  }
+}

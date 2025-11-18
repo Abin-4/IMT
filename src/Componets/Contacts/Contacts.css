@@ -1,0 +1,387 @@
+.contacts-container {
+  max-width: 1700px;
+ 
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+.contacts-hero {
+  position: relative;
+  margin-bottom: 60px;
+  overflow: hidden;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 20px;
+  margin-top: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.contacts-hero h1 {
+  font-size: 3rem;
+   color:  #ffffff;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  z-index: 2;
+  position: relative;
+}
+
+.contacts-hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.contacts-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.8);
+}
+
+.contacts-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.7);
+  z-index: 1;
+}
+
+.contacts-hero p {
+  font-size: 1.2rem;
+  color: #333333;
+  z-index: 2;
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.contacts-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.contacts-info h2,
+.contacts-form h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #2196f3;
+  border-bottom: 2px solid #2196f3;
+  padding-bottom: 10px;
+}
+
+.contacts-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.contacts-icon {
+  background-color: #2196f3;
+  color: #ffffff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.contacts-details h3 {
+  margin: 0 0 5px 0;
+  color: #333333;
+}
+
+.contacts-details p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.5;
+}
+
+/* Map Section Styles */
+.contacts-map-section {
+  margin-bottom: 80px;
+}
+
+.contacts-map-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2196f3;
+  border-bottom: 2px solid #2196f3;
+  padding-bottom: 10px;
+}
+
+.contacts-map-container {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  border: 1px solid #e0e0e0;
+}
+
+.contacts-interactive-map {
+  border-radius: 15px;
+}
+
+.contacts-map-popup {
+  text-align: center;
+  padding: 15px;
+  min-width: 250px;
+}
+
+.contacts-map-popup h4 {
+  color: #2196f3;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.contacts-map-popup p {
+  margin: 5px 0;
+  color: #666666;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Location Info Cards */
+.contacts-location-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.contacts-location-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.contacts-location-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(33, 150, 243, 0.15);
+}
+
+.contacts-location-card i {
+  font-size: 2.5rem;
+  color: #2196f3;
+  margin-bottom: 15px;
+}
+
+.contacts-location-card h4 {
+  color: #333333;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.contacts-location-card p {
+  color: #666666;
+  margin: 5px 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Contact Form */
+.contacts-form form {
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+}
+
+.contacts-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.contacts-form-group {
+  margin-bottom: 20px;
+}
+
+.contacts-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.contacts-form-group input,
+.contacts-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  background: #ffffff;
+}
+
+.contacts-form-group input:focus,
+.contacts-form-group textarea:focus {
+  outline: none;
+  border-color: #2196f3;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+.contacts-btn {
+  background-color: #2196f3;
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%;
+}
+
+.contacts-btn:hover {
+  background-color: #1976d2;
+}
+
+.contacts-btn-whatsapp {
+  background-color: #25D366;
+}
+
+.contacts-btn-whatsapp:hover {
+  background-color: #128C7E;
+}
+
+/* WhatsApp Sections */
+.contacts-whatsapp-quick {
+  margin-top: 30px;
+  padding: 20px;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+.contacts-whatsapp-quick h3 {
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.contacts-whatsapp-buttons {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.contacts-whatsapp-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 12px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.contacts-whatsapp-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.contacts-whatsapp-btn i {
+  margin-right: 8px;
+}
+
+.contacts-form-note {
+  background: #e3f2fd;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border-left: 4px solid #2196f3;
+}
+
+.contacts-form-note p {
+  margin: 0;
+  color: #1976d2;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contacts-form-note i {
+  color: #2196f3;
+}
+
+.contacts-whatsapp-popup-link {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.contacts-whatsapp-popup-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25D366;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.contacts-whatsapp-popup-link a:hover {
+  background: #128C7E;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contacts-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .contacts-form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .contacts-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .contacts-location-info {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .contacts-location-card {
+    padding: 20px;
+  }
+  
+  .contacts-map-container {
+    margin-bottom: 20px;
+  }
+}
